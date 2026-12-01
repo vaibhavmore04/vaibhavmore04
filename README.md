@@ -97,12 +97,6 @@
   <img src="https://streak-stats.demolab.com?user=vaibhavmore04&theme=tokyonight&hide_border=true"/>
 </p>
 
-## 📈 Contribution Activity
-## 📈 Contribution Activity
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vaibhavmore04&theme=github-dark&hide_border=true)](https://github.com/vaibhavmore04)
-
----
 
 ## 🤝 Connect With Me
 
