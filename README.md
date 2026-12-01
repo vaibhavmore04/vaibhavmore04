@@ -98,8 +98,9 @@
 </p>
 
 ## 📈 Contribution Activity
+## 📈 Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vaibhavmore04&theme=tokyo-night&hide_border=true)](https://github.com/vaibhavmore04)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vaibhavmore04&theme=github-dark&hide_border=true)](https://github.com/vaibhavmore04)
 
 ---
 
