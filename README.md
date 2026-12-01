@@ -1,9 +1,62 @@
 
-# Hi there, I'm Vaibhav More 👋
+<h1 align="center">Hi 👋, I'm Vaibhav More</h1>
 
-### Software Developer | MERN Stack Developer | DSA Enthusiast
+<h3 align="center">Software Developer | MERN Stack Developer | DSA Enthusiast</h3>
 
-Passionate about building scalable web applications, solving real-world problems and exploring emerging technologies.
+<p align="center">
+  <a href="https://www.linkedin.com/in/vaibhav-more-a80399325">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/vaibhavmore04">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=vaibhavmore04&color=blue&style=for-the-badge&label=PROFILE+VIEWS"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🧩 ShodhCode | DSA Progress Tracker & Aggregator |
+| 🎓 Shree Academy Management System | Client-Based MERN Stack Application |
+| 🔐 LLM Security System | ML-Based Prompt Injection & Jailbreak Detection |
+
+[Explore All My Repositories →](https://github.com/vaibhavmore04?tab=repositories)
+
+---
+
+## 💻 Languages & Technologies
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,java,python,js"/>
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react"/>
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/>
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel"/>
+</p>
+
+### Core Concepts
+
+`Data Structures & Algorithms` `OOP` `DBMS`
+`REST APIs` `JWT` `WebSockets`
 
 ---
 
@@ -11,8 +64,8 @@ Passionate about building scalable web applications, solving real-world problems
 
 - 🎓 Computer Engineering student at K.K. Wagh Institute of Engineering Education & Research (2023–2027).
 - 💼 Software Developer Intern at Heal Bharat Services LLP.
-- 🚀 Passionate about MERN Stack and Full Stack Development.
-- 🧠 Interested in Data Structures, Algorithms and Problem Solving.
+- 🚀 Passionate about Full Stack Development and Problem Solving.
+- 🧠 Interested in Data Structures and Algorithms.
 - 🔐 Exploring Machine Learning and LLM Security.
 - 🏆 PBL Competition Winner — ShodhCode.
 - 📄 Research paper on LLM Security accepted at RTET 2026.
@@ -20,40 +73,9 @@ Passionate about building scalable web applications, solving real-world problems
 
 ---
 
-## 🛠️ Technical Skills
-
-- **Programming Languages:** C, Java, Python, JavaScript
-- **Frontend:** HTML, CSS, React.js
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Core Concepts:** DSA, OOP, DBMS
-- **Web Technologies:** REST APIs, JWT, WebSockets
-- **Developer Tools:** Git, GitHub, Postman, VS Code
-- **Deployment Platforms:** Vercel, Render
-
----
-
-## 🚀 Featured Projects
-
-### 🧩 ShodhCode — DSA Progress Tracker
-
-A web platform that helps students track, organize and revise their solved DSA problems across LeetCode, GeeksforGeeks and Codeforces.
-
-### 🎓 Shree Academy Management System
-
-A client-based MERN Stack application for managing admission inquiries, students, administrative operations and study materials.
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB.
-
-### 🔐 LLM Security System
-
-An ongoing research-oriented project focused on detecting prompt injection and jailbreak attacks in Large Language Models using Machine Learning.
-
----
-
 ## 🏆 Achievements & Leadership
 
-- 🥇 First Place — PBL Competition (ShodhCode)
+- 🥇 First Place — PBL Competition
 - 📄 Research Paper Accepted — RTET 2026
 - 💡 PCCOE Hackathon — Round 2 Qualified
 - 👥 Co-Head, Design Team — E-Cell
@@ -62,11 +84,34 @@ An ongoing research-oriented project focused on detecting prompt injection and j
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-more-a80399325)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vaibhavmore04)
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vaibhavmore04&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavmore04&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vaibhavmore04&theme=tokyonight&hide_border=true"/>
+</p>
+
+## 📈 Contribution Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vaibhavmore04&theme=tokyo-night&hide_border=true)](https://github.com/vaibhavmore04)
 
 ---
 
-*Turning ideas into code and solving real-world problems through technology.*
+## 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/vaibhav-more-a80399325)
+- [GitHub — @vaibhavmore04](https://github.com/vaibhavmore04)
+
+---
+
+<p align="center">
+  <i>Turning ideas into code and solving real-world problems through technology.</i>
+</p>
+
+<h4 align="center">⭐ Thanks for visiting my profile!</h4>
