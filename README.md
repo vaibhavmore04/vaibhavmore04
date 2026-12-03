@@ -17,14 +17,13 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🧩 ShodhCode | DSA Progress Tracker & Aggregator |
-| 🎓 Shree Academy Management System | Client-Based MERN Stack Application |
-| 🔐 LLM Security System | ML-Based Prompt Injection & Jailbreak Detection |
+| Project | Description | Live Demo |
+|---|---|---|
+| 🧩 ShodhCode | DSA Progress Tracker & Aggregator | [🌐 Visit Website](https://shodh-code-1.onrender.com/) |
+| 🎓 Shree Academy Management System | Client-Based MERN Stack Application | — |
+| 🔐 LLM Security System | ML-Based Prompt Injection & Jailbreak Detection | — |
 
 [Explore All My Repositories →](https://github.com/vaibhavmore04?tab=repositories)
-
 ---
 
 ## 💻 Languages & Technologies
