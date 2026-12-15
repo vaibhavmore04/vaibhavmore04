@@ -8,18 +8,12 @@ on:
     branches:
       - main
     paths:
-      - 'Profile/config.json'
-      - 'Profile/fetch.mjs'
-      - 'Profile/render.mjs'
-      - 'Profile/validate.mjs'
-      - 'Profile/avatar.png'
+      - 'Profile/**'
+      - '!Profile/cards/**'
+      - '!Profile/data/**'
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/profile-cards.yml'
-    paths-ignore:
-      - 'Profile/cards/**'
-      - 'Profile/data/**'
-      - 'README.md'
 
 permissions:
   contents: write
