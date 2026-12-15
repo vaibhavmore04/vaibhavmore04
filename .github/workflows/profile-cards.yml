@@ -1,0 +1,75 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'Profile/config.json'
+      - 'Profile/fetch.mjs'
+      - 'Profile/render.mjs'
+      - 'Profile/validate.mjs'
+      - 'Profile/avatar.png'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+    paths-ignore:
+      - 'Profile/cards/**'
+      - 'Profile/data/**'
+      - 'README.md'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-cards:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch GitHub statistics
+        id: fetch_stats
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node Profile/fetch.mjs
+
+      - name: Render SVG profile cards
+        if: steps.fetch_stats.outcome == 'success'
+        run: node Profile/render.mjs
+
+      - name: Validate SVG cards
+        if: steps.fetch_stats.outcome == 'success'
+        run: node Profile/validate.mjs
+
+      - name: Commit updated cards
+        if: steps.fetch_stats.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Profile/cards/
+          if git diff --cached --quiet; then
+            echo "No changes to Profile/cards/ to commit."
+          else
+            git commit -m "chore(profile): update animated SVG cards [skip ci]"
+            git push
+          fi

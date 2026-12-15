@@ -1,0 +1,19 @@
+{
+  "name": "vaibhavmore04-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated red contribution-square themed GitHub profile README for Vaibhav More",
+  "scripts": {
+    "fetch": "node Profile/fetch.mjs",
+    "render": "node Profile/render.mjs",
+    "validate": "node Profile/validate.mjs",
+    "preview": "node Profile/preview-server.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

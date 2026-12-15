@@ -1,0 +1,172 @@
+{
+  "personal": {
+    "name": "Vaibhav More",
+    "animatedName": "VAIBHAV",
+    "username": "vaibhavmore04",
+    "location": "Nashik, Maharashtra, India",
+    "role": "Software Developer | MERN Stack Developer | DSA Enthusiast",
+    "avatarPath": "Profile/avatar.png",
+    "tagline": "Turning ideas into code and solving real-world problems through technology."
+  },
+  "about": [
+    {
+      "hash": "a7f3c91",
+      "ref": "HEAD -> main",
+      "message": "Software Developer Intern at Heal Bharat Services LLP."
+    },
+    {
+      "hash": "8b2e4d0",
+      "message": "Building real-world applications using MERN Stack."
+    },
+    {
+      "hash": "5c91a3f",
+      "message": "Exploring Machine Learning and LLM Security."
+    },
+    {
+      "hash": "3e4b7c2",
+      "message": "Practicing Data Structures and Algorithms."
+    },
+    {
+      "hash": "9d12f84",
+      "message": "Research paper accepted at RTET 2026."
+    },
+    {
+      "hash": "6a08e15",
+      "message": "PBL Competition Winner with ShodhCode."
+    },
+    {
+      "hash": "1f4c6b9",
+      "message": "Computer Engineering student at K.K. Wagh Institute of Engineering Education and Research, 2023–2027."
+    }
+  ],
+  "techStack": [
+    { "name": "C", "slug": "c" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Java", "slug": "java" },
+    { "name": "Python", "slug": "python" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Express.js", "slug": "express" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Postman", "slug": "postman" },
+    { "name": "VS Code", "slug": "vscode" },
+    { "name": "Vercel", "slug": "vercel" }
+  ],
+  "coreConcepts": [
+    "DSA",
+    "OOP",
+    "DBMS",
+    "REST APIs",
+    "JWT",
+    "WebSockets"
+  ],
+  "projects": [
+    {
+      "id": "shodhcode",
+      "name": "ShodhCode",
+      "description": "DSA Progress Tracker and Aggregator",
+      "url": "https://shodh-code-1.onrender.com/",
+      "tags": ["MERN", "Aggregator", "DSA"],
+      "icon": "code"
+    },
+    {
+      "id": "shree-academy",
+      "name": "Shree Academy Management System",
+      "description": "Client-Based MERN Stack Application",
+      "url": "https://www.shreeacadamy.in/",
+      "tags": ["MongoDB", "Express", "React", "Node.js"],
+      "icon": "academy"
+    },
+    {
+      "id": "llm-security",
+      "name": "LLM Security System",
+      "description": "ML-Based Prompt Injection and Jailbreak Detection",
+      "url": "https://guardrailx-web.onrender.com/",
+      "tags": ["Python", "ML", "LLM Security"],
+      "icon": "shield"
+    },
+    {
+      "id": "repositories",
+      "name": "Explore All Repositories",
+      "description": "Discover my other projects and contributions.",
+      "url": "https://github.com/vaibhavmore04?tab=repositories",
+      "tags": ["GitHub", "Open Source", "Projects"],
+      "icon": "repos"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "First Place — PBL Competition",
+      "category": "Competition",
+      "icon": "trophy"
+    },
+    {
+      "title": "Research Paper Accepted — RTET 2026",
+      "category": "Research",
+      "icon": "paper"
+    },
+    {
+      "title": "PCCOE Hackathon — Round 2 Qualified",
+      "category": "Hackathon",
+      "icon": "bolt"
+    },
+    {
+      "title": "Co-Head, Design Team — E-Cell",
+      "category": "Leadership",
+      "icon": "team"
+    },
+    {
+      "title": "AWS Academy Cloud Foundations",
+      "category": "Certification",
+      "icon": "cloud"
+    },
+    {
+      "title": "Full Stack Web Development — Udemy",
+      "category": "Certification",
+      "icon": "terminal"
+    }
+  ],
+  "connect": {
+    "github": {
+      "label": "GitHub",
+      "handle": "@vaibhavmore04",
+      "url": "https://github.com/vaibhavmore04"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "handle": "Vaibhav More",
+      "url": "https://www.linkedin.com/in/vaibhav-more-a80399325"
+    },
+    "email": {
+      "label": "Email",
+      "handle": "vaibhavmore96kp@gmail.com",
+      "url": "mailto:vaibhavmore96kp@gmail.com"
+    },
+    "resume": {
+      "label": "Resume",
+      "handle": "Download PDF",
+      "url": ""
+    }
+  },
+  "themes": {
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "textPrimary": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    },
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "textPrimary": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    }
+  }
+}
