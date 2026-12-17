@@ -411,6 +411,7 @@ text {
   <rect class="sday" x="1219.6000000000001" y="84.8" width="18" height="18" rx="3.5" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1.2" style="animation-delay:1.870s"/>
   <rect class="sday" x="1219.6000000000001" y="107.6" width="18" height="18" rx="3.5" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1.2" style="animation-delay:1.915s"/>
   <rect class="sday" x="1219.6000000000001" y="130.4" width="18" height="18" rx="3.5" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1.2" style="animation-delay:1.960s"/>
+  <rect class="cday" x="1219.6000000000001" y="153.2" width="18" height="18" rx="3.5" fill="#F1E2DD" style="animation-delay:1.300s"/>
   <line x1="28" y1="238" x2="1252" y2="238" stroke="#EAD3CC" stroke-width="1"/>
   <text x="214" y="260" font-size="13" font-weight="700" text-anchor="middle" fill="#7A5E5A">TOTAL CONTRIBUTIONS</text>
   <text x="214" y="288" font-size="22" font-weight="700" text-anchor="middle" fill="#E1141A">76</text>
